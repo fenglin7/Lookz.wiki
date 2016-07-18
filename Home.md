@@ -44,15 +44,31 @@ As a power user, I want to not just do what the normal user does but also find o
 * [list the different screens used in the app]
 
 #### External services
-* [list which APIs or external services will your app use?]
+Currently just Parse
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * ClothingViewCell
+  * ClothingView
+  * CustomCameraOverlayView
+  * LookViewCell
+  * LookView
+  * NewLookView
+
 * View Controllers
-  * [list all view controllers you will need]
+  * TabViewController
+  * PhotoTakingController
+  * WardrobeViewController
+  * LookViewController
+
 * Other Classes
-  * [list any other classes you will need]
+  * PhotoTakingHelper
+  * ParseHelper
+  * User
+  * Look
+  * Clothing
+
+
 
 #### Data models
 * [list all Parse data models your app will need]
