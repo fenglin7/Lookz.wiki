@@ -22,13 +22,17 @@ Welcome to the Lookz wiki!
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+Lookz at it’s core is a wardrobe organization app. It helps you keep track of your clothes and helps you manage nice outfit combinations of clothes you have.
+Added feature is a outfit sharing function where you can share your nice combinations of clothes with other people and browse other people’s nice combination of clothes.
+
 
 #### Audience
-[who is this app targeting?]
+The app is mainly targetted at savvy young people who have too much clothes that they cant keep track of.  Mostly people between 16-35 who are interested in how they look with too much clothes. They would likely use the app everyday before they go out. They can also browse apps when they are on the go anytime of the day.
 
 #### Experience
-[how will your users interact with this app?]
+As a normal user, I want to be able to take photos to add to my wardrobe collection and I can browse generated outfits. I want to feel delighted to new clothes combinations that my wardrobe offer.
+As a power user, I want to not just do what the normal user does but also find out what my friend’s wardrobe collection is, what their outfit combinations look like and also let them know what my outfits look like. While browsing I would like to know what brands of clothes others are wearing and replicate that look in my own means.
+
 
 [Back to top ^](#)
 
