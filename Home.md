@@ -24,6 +24,7 @@ Welcome to the Lookz wiki!
 #### Objective
 Lookz at it’s core is a wardrobe organization app. It helps you keep track of your clothes and helps you manage nice outfit combinations of clothes you have.
 Added feature is a outfit sharing function where you can share your nice combinations of clothes with other people and browse other people’s nice combination of clothes.
+(Added feature would not be developed as part of the MVP due to time constraint)
 
 
 #### Audience
