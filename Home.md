@@ -64,14 +64,12 @@ Currently just Parse
 * Other Classes
   * PhotoTakingHelper
   * ParseHelper
-  * User
-  * Look
-  * Clothing
-
 
 
 #### Data models
-* [list all Parse data models your app will need]
+  * User
+  * Look
+  * Clothing
 
 [Back to top ^](#)
 
@@ -82,23 +80,28 @@ Currently just Parse
 
 #### Week 1
 _planing your app_
-* [goals for the week]
+* Complete Photo Taking Feature
+  * Take a photo with a custom overlay of a shirt template
+  * Save photo to parse server
+* Complete Wardrobe Browsing Feature
+  * Retrieve Clothing Photos
+  * Display Clothing Items in a table view
+  * Look at the clothing in depth
+* Complete Lookz Management Feature
+  * Generate randomized Looks with user content
+  * Save Generated Looks
+  * View Generated Looks as a collection in a container view
+  * View individual saved Looks
 
 #### Week 2
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
 
 #### Week 3
-* [goals for the week]
-
-#### Week 4
-* [goals for the week, should be finishing all core features]
-
-#### Week 5
 _starting the polish_
 * [goals for the week]
 
-#### Week 6
+#### Week 4
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
 
