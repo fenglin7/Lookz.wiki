@@ -95,14 +95,17 @@ _planing your app_
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Complete Photo Taking Feature
+* Complete Wardrobe Browsing Feature
+* Complete Lookz Management Feature
 
 #### Week 3
 _starting the polish_
-* [goals for the week]
+* Get a nice template and apply template
 
 #### Week 4
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* finish application and submit on App Store
 
 [Back to top ^](#)
