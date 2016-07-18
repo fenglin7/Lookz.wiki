@@ -53,6 +53,7 @@ As a power user, I want to not just do what the normal user does but also find o
   * Acts as a button to take Photo
   * UIImagePicker page with custom overlay
   * Save Cropped Photo
+
 #### External services
 Currently just Parse
 
