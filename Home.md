@@ -104,6 +104,8 @@ _planing your app_
   * View Generated Looks as a collection in a container view - 1 day
   * View individual saved Looks - 1 day
 
+* Buffer days = weekends
+
 #### Week 2
 _finishing a usable build_
 * Complete Photo Taking Feature
