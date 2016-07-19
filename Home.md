@@ -96,8 +96,8 @@ _planing your app_
   * Save photo to parse server - 2 days
 * Complete Wardrobe Browsing Feature
   * Retrieve Clothing Photos - 2 days
-  * Display Clothing Items in a table view - 1 days
-  * Look at the clothing in depth - 1 days
+  * Display Clothing Items in a table view - 1 day
+  * Look at the clothing in depth - 1 day
 * Complete Lookz Management Feature
   * Generate randomized Looks with user content 1 day
   * Save Generated Looks - 1 day
