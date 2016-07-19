@@ -92,17 +92,17 @@ Currently just Parse
 #### Week 1
 _planing your app_
 * Complete Photo Taking Feature
-  * Take a photo with a custom overlay of a shirt template
-  * Save photo to parse server
+  * Take a photo with a custom overlay of a shirt template - 1 week
+  * Save photo to parse server - 2 days
 * Complete Wardrobe Browsing Feature
-  * Retrieve Clothing Photos
-  * Display Clothing Items in a table view
-  * Look at the clothing in depth
+  * Retrieve Clothing Photos - 2 days
+  * Display Clothing Items in a table view - 1 days
+  * Look at the clothing in depth - 1 days
 * Complete Lookz Management Feature
-  * Generate randomized Looks with user content
-  * Save Generated Looks
-  * View Generated Looks as a collection in a container view
-  * View individual saved Looks
+  * Generate randomized Looks with user content 1 day
+  * Save Generated Looks - 1 day
+  * View Generated Looks as a collection in a container view - 1 day
+  * View individual saved Looks - 1 day
 
 #### Week 2
 _finishing a usable build_
